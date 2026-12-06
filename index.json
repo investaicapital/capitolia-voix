@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "langues": {
     "fr": {
       "tag": "voix-fr-e1",
@@ -99,6 +99,10 @@
     },
     "fi": {
       "tag": "voix-fi-e1",
+      "cache": "e1"
+    },
+    "nb": {
+      "tag": "voix-nb-e1",
       "cache": "e1"
     }
   }
