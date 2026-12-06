@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "langues": {
     "fr": {
       "tag": "voix-fr-e1",
@@ -79,6 +79,10 @@
     },
     "zh-Hant": {
       "tag": "voix-zh-Hant-e1",
+      "cache": "e1"
+    },
+    "cs": {
+      "tag": "voix-cs-e1",
       "cache": "e1"
     }
   }
